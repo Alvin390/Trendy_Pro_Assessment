@@ -95,6 +95,8 @@ npm install
 copy .env.example .env.local
 
 npm run dev
+
+For Tests: npm run test
 ```
 
 App: `http://localhost:5173`
