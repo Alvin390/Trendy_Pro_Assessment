@@ -1,3 +1,6 @@
+# Name: Alvin Kariuki
+# Email: alvinkariuki07@gmail.com
+
 # Application Workflow Tracker
 
 A full-stack workflow tracker for managing business applications through a structured review process, built with Django + Django Ninja on the backend and React + TypeScript on the frontend.
